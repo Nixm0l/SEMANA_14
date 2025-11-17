@@ -1,0 +1,85 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\UPN\\Desktop\\semana_14\\semana_14.ejem01\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{747722DB-6859-4E40-B190-27F3AA61A097}|..\\BIBLI_IO_SYAVENTAS\\BIBLI_IO_SYAVENTAS.csproj|c:\\users\\upn\\desktop\\semana_14\\bibli_io_syaventas\\claseinterfaz.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABFE8A1E-DF5F-453F-AB4B-1A614F96DC26}|..\\SYS_VENTAS\\SYS_VENTAS.csproj|c:\\users\\upn\\desktop\\semana_14\\sys_ventas\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA23124F-08B1-4BF9-8D34-D7C66447D69C}|semana_14.ejem01.csproj|c:\\users\\upn\\desktop\\semana_14\\semana_14.ejem01\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA23124F-08B1-4BF9-8D34-D7C66447D69C}|semana_14.ejem01.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ClaseInterfaz.cs",
+              "DocumentMoniker": "C:\\Users\\UPN\\Desktop\\semana_14\\BIBLI_IO_SYAVENTAS\\ClaseInterfaz.cs",
+              "RelativeDocumentMoniker": "..\\BIBLI_IO_SYAVENTAS\\ClaseInterfaz.cs",
+              "ToolTip": "C:\\Users\\UPN\\Desktop\\semana_14\\BIBLI_IO_SYAVENTAS\\ClaseInterfaz.cs",
+              "RelativeToolTip": "..\\BIBLI_IO_SYAVENTAS\\ClaseInterfaz.cs",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAAAGQAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T15:45:43.949Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\UPN\\Desktop\\semana_14\\SYS_VENTAS\\Program.cs",
+              "RelativeDocumentMoniker": "..\\SYS_VENTAS\\Program.cs",
+              "ToolTip": "C:\\Users\\UPN\\Desktop\\semana_14\\SYS_VENTAS\\Program.cs",
+              "RelativeToolTip": "..\\SYS_VENTAS\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T15:43:03.833Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\UPN\\Desktop\\semana_14\\semana_14.ejem01\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\UPN\\Desktop\\semana_14\\semana_14.ejem01\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAQwAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T14:21:02.568Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

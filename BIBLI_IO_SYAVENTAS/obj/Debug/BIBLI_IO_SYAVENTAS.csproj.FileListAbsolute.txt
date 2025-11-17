@@ -1,0 +1,6 @@
+C:\Users\UPN\Desktop\semana_14\BIBLI_IO_SYAVENTAS\bin\Debug\BIBLI_IO_SYAVENTAS.dll
+C:\Users\UPN\Desktop\semana_14\BIBLI_IO_SYAVENTAS\bin\Debug\BIBLI_IO_SYAVENTAS.pdb
+C:\Users\UPN\Desktop\semana_14\BIBLI_IO_SYAVENTAS\obj\Debug\BIBLI_IO_SYAVENTAS.csproj.AssemblyReference.cache
+C:\Users\UPN\Desktop\semana_14\BIBLI_IO_SYAVENTAS\obj\Debug\BIBLI_IO_SYAVENTAS.csproj.CoreCompileInputs.cache
+C:\Users\UPN\Desktop\semana_14\BIBLI_IO_SYAVENTAS\obj\Debug\BIBLI_IO_SYAVENTAS.dll
+C:\Users\UPN\Desktop\semana_14\BIBLI_IO_SYAVENTAS\obj\Debug\BIBLI_IO_SYAVENTAS.pdb
